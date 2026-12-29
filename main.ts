@@ -3,10 +3,10 @@ import { readdirSync, readFileSync, writeFileSync } from "node:fs";
 const fileName = readdirSync("/input")[0];
 const data = readFileSync("/input/" + fileName);
 
-for (let index = 0; index < data.length; index++) {
-  const byte = data[index];
-  if ((byte >= 65 && byte <= 90) || (byte >= 97 && byte <= 122)) {
-    data[index] = byte ^ 32;
+for (let i = 0; i < data.length; i++) {
+  const b = data[i];
+  if ((b >= 65 && b <= 90) || (b >= 97 && b <= 122)) {
+    data[i] = b ^ 32;
   }
 }
 
